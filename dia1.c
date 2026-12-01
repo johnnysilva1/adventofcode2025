@@ -18,7 +18,7 @@ int ehmenor(int a, int b){
 int main(int argc, char *argv[]){
 	int num[1000] = {0}, maior = 0, menor = 1000, primeiro, segundo, terceiro, n;
 
-    FILE *file = fopen("in2", "r");
+    FILE *file = fopen("day1_input.txt", "r");
 	
 	while(fscanf(file, "%d", &n) == 1){
 		num[n]++;
